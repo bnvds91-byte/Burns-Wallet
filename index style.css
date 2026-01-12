@@ -1,0 +1,68 @@
+body{
+    height: d100vh;
+    background-color: black;}
+
+.container-logo{
+width: 200 px;}
+
+.container-logo img{
+width: 100%}
+
+.color{
+color: white;}
+
+.color{
+display: grid;
+place-items: center;}
+
+.container-1{
+display: flex;
+width: 100 px;
+height: 50px;
+border: 1 px solid brown;
+justify-content: center;
+align-items: center;
+color: white;
+background-color: black;}
+
+h1{
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;}
+
+.navbar{
+height: 70%;
+width: 100 px;
+float: left;
+top: 0;
+left: 0;
+background-color: #333;
+overflow-x: hidden;
+}
+
+.navbar a{
+font-family: monserrat;
+display: block;
+color: #f2f2f2;
+font-weight: 700;
+text-align: center;
+padding: 16px;
+text-decoration: none;}
+
+.navbar a.active{
+    background-color: orange;
+    color: #fff;}
+
+.alinear{
+    display: flex;
+    justify-content: center;
+vertical-align: middle;}
+
+
+footer{background-color: black;
+    color: white;
+    height: 50px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;}

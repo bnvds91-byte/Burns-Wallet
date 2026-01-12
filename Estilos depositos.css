@@ -1,0 +1,41 @@
+body{
+  height: 100dvh;
+    background-color: gray;}
+
+.container-1{
+  display: flex;
+width: 100 px;
+height: 50px;
+border: 1 px solid brown;
+justify-content: center;
+align-items: center;
+color: white;
+background-color: black;}
+
+h1{
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;}
+
+.container{
+  max-width: 400px;
+  margin: 0 auto;
+  color: black;
+  display: grid; 
+  place-items: center;
+text-align: center;}
+
+.form-group{
+  text-align: center;
+      color: black;}
+
+footer{
+  background-color: black;
+    color: white;
+    height: 50px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;}
+
+

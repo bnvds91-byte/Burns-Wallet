@@ -1,0 +1,48 @@
+body{
+    height: 100dvh;
+    background-color: gray;}
+
+.color{
+color: white;}
+
+.color{
+display: grid;
+place-items: center;}
+
+.container-1{
+display: flex;
+width: 100 px;
+height: 50px;
+border: 1 px solid brown;
+justify-content: center;
+align-items: center;
+color: white;
+background-color: black;}
+
+h1{
+  font-family: "Ubuntu", sans-serif;
+  font-weight: 300;
+  font-style: normal;}
+
+
+
+.form{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 800 px;
+  background: black;}
+
+.form-group{
+  color: white;}
+
+
+footer{
+  background-color: black;
+    color: white;
+    height: 50px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;}
